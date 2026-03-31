@@ -1,16 +1,39 @@
-## Hi there 👋
+### 🔬 Professional Background & Philosophy
 
-<!--
-**asunode/asunode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electronics Engineer and Software Developer specializing in the seamless integration of embedded hardware and cross-platform software. My research and development efforts focus on designing distributed IoT architectures, smart automation environments, and modular applications.
 
-Here are some ideas to get you started:
+My engineering philosophy revolves around the **harmony of the whole**. Rather than superficial complexity, I prioritize building robust, highly integrated bridges between low-level hardware components (microcontrollers, isolated local networks) and high-level user interfaces (responsive dashboards). The goal is always to create unified, stable, and functionally cohesive ecosystems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Hardware-to-Software Synthesis:** Bridging the gap between physical analog/digital system designs and modern, responsive front-end architectures.
+* **Distributed Architectures:** Developing secure, localized, and unified node ecosystems for IoT and data tracking.
+* **Purpose-Driven Engineering:** Focusing on system maintainability, stability, and the complete integration of end-to-end solutions.
+* ---
+
+### 🛠 Technology Ecosystem & Stack
+
+My work involves a blend of hardware configuration and cross-platform software development, allowing for the creation of robust, self-contained systems.
+
+**Software Development & Frameworks:**
+* **Languages:** Dart, C++, C, Python (IoT scripting)
+* **Frameworks:** Flutter (Desktop/Mobile), Node.js
+* **Database & Backend:** Firebase, SQLite, REST API integration
+* **Architecture:** Object-Oriented Programming (OOP), Modular Design
+---
+
+### 🚀 Featured Architectures & Development Focus
+
+My current research and active development span across several domains, heavily emphasizing modularity, local network security, and cohesive user experiences:
+
+* **HomeDash (Unified IoT Dashboard):** A comprehensive, Flutter-based desktop application engineered as the central nervous system for localized automation ecosystems. It interfaces seamlessly with isolated microcontroller networks (ESP32/ESPHome) to provide real-time telemetry, node control, and system diagnostics.
+* **Modular Business Management Architecture:** Development of a scalable, multi-module commercial tracking application. The architecture prioritizes separation of concerns (handling CRM, inventory, and finance modules independently) while maintaining a highly harmonized and functional user interface.
+* **Embedded Edge Computing & Local Networks:** Continuous design, configuration, and testing of robust edge devices. This includes custom firmware compilation, sensor integration, and ensuring high availability and accurate data transmission within strictly isolated subnets.
+
+**IoT & Hardware Engineering:**
+* **Microcontrollers:** ESP32 (including ESP32-C6), ESP8266, Arduino
+* **Automation Platforms:** Home Assistant, ESPHome
+* **Network & Infrastructure:** Isolated Local Networks, MQTT, TCP/IP protocols
+
+**Tools & Workflows:**
+* **Version Control:** Git, GitHub
+* **Design & UI/UX:** Material Design principles, clean and functional UI architecture
+* **IDE:** VS Code, Arduino IDE
