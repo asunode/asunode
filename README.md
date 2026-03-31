@@ -37,3 +37,18 @@ My current research and active development span across several domains, heavily 
 * **Version Control:** Git, GitHub
 * **Design & UI/UX:** Material Design principles, clean and functional UI architecture
 * **IDE:** VS Code, Arduino IDE
+
+---
+
+### 🌐 Connect & Comprehensive Portfolio
+
+While this repository highlights my technical ecosystem and architectural focus, my complete professional history, detailed project case studies, and full curriculum vitae are available on my personal websites.
+
+If you are interested in discussing system architectures, end-to-end IoT integrations, or potential engineering collaborations, I welcome professional inquiries.
+
+* 🌍 **Global Portfolio & CV:** [sinankurtoglu.com](https://www.sinankurtoglu.com/)
+* 🇹🇷 **Local Portfolio & CV:** [sinankurtoglu.com.tr](https://www.sinankurtoglu.com.tr/)
+* 💼 **LinkedIn:** [in/sinankurtoglu](https://www.linkedin.com/in/sinankurtoglu)
+
+> *"Accurate, Swift, Unified Node."*
+> 
