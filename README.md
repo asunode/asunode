@@ -7,7 +7,7 @@ My engineering philosophy revolves around the **harmony of the whole**. Rather t
 * **Hardware-to-Software Synthesis:** Bridging the gap between physical analog/digital system designs and modern, responsive front-end architectures.
 * **Distributed Architectures:** Developing secure, localized, and unified node ecosystems for IoT and data tracking.
 * **Purpose-Driven Engineering:** Focusing on system maintainability, stability, and the complete integration of end-to-end solutions.
-* ---
+
 
 ### 🛠 Technology Ecosystem & Stack
 
